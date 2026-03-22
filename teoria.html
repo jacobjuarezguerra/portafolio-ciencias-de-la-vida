@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teoría - Ciencias de la Vida 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body class="bg-surface font-body text-on-surface">
+    <!-- SideNavBar -->
+    <aside class="sidebar" id="sidebar">
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-link">
+                <span class="nav-icon material-symbols-outlined">home</span>
+                <span class="nav-text">Inicio</span>
+            </a>
+            <a href="teoria.html" class="nav-link active" style="position:relative">
+                <span class="nav-icon material-symbols-outlined">menu_book</span>
+                <span class="nav-text">Teoría</span>
+            </a>
+            <a href="laboratorio.html" class="nav-link">
+                <span class="nav-icon material-symbols-outlined">biotech</span>
+                <span class="nav-text">Laboratorio</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Mobile Menu Button -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span class="nav-icon material-symbols-outlined">menu</span>
+    </button>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+        <!-- TopAppBar -->
+        <header class="topbar">
+            <div class="topbar-title">Ciencias de la Vida 2026</div>
+
+        </header>
+
+        <main class="main-content">
+            <!-- Hero Header Section -->
+            <section class="hero-theory">
+                <div class="hero-theory-content">
+                    <h2 class="hero-theory-title">Exploración Teórica</h2>
+                    <p class="hero-theory-subtitle">Registro analítico de los fundamentos y casos abordados durante el curso.</p>
+                </div>
+                <div class="hero-theory-icon">
+                    <span class="material-symbols-outlined">menu_book</span>
+                </div>
+            </section>
+
+            <!-- 2.1 Casos Integradores -->
+            <section class="section" id="casos-integradores">
+                <div class="section-header">
+                    <h3 class="section-title">2.1 Casos Integradores</h3>
+                    <div class="section-line"></div>
+                </div>
+                <div class="caso-grid">
+                    <div class="caso-main">
+                        <div class="caso-image-container">
+                            <img src="assets/teoria/casos-integradores/Caso1.jpg" alt="Caso Integrador 1" class="caso-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="caso-image-placeholder" style="display: none;">
+                                <span class="material-symbols-outlined text-4xl">image</span>
+                            </div>
+                        </div>
+                        <div class="caso-details">
+                            <h4 class="caso-title">Prueba Integradora</h4>
+                            <div class="caso-meta">
+                                <div class="meta-item">
+                                    <span class="meta-label">Estudio</span>
+                                    <span class="meta-value">Poco tiempo, solo anotaciones</span>
+                                </div>
+                                <div class="meta-item">
+                                    <span class="meta-label">Metodología</span>
+                                    <span class="meta-value">Repaso con anotaciones de clase</span>
+                                </div>
+                            </div>
+                            <div class="caso-description">
+                                <p class="description-text">Éramos 5 integrantes en el grupo pero solo 2 trabajamos durante la prueba. Un compañero se unió cuando ya casi acabábamos. A pesar de estudiar poco y solo con anotaciones, logramos sacar 100.</p>
+                                <div class="caso-team">
+                                    <span class="material-symbols-outlined text-sm">group</span>
+                                    <span class="team-text">Trabajo en equipo: 2 de 5 integrantes activos</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="caso-reflection">
+                        <div class="reflection-card">
+                            <h5 class="reflection-title">
+                                <span class="material-symbols-outlined text-sm">psychology</span>
+                                Reflexión Crítica
+                            </h5>
+                            <p class="reflection-text">
+                                A pesar de que estudiamos poco y éramos solo 2 integrantes activos, logramos sacar 100. Esto demuestra que las anotaciones de clase fueron suficientes y que comprendimos bien los temas durante el curso. La falta de participación de los demás integrantes no afectó nuestro resultado, aunque hubiera sido ideal tener más colaboración.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2.2 Actividades Favoritas -->
+            <section class="section" id="actividades-favoritas">
+                <div class="section-header">
+                    <h3 class="section-title">2.2 Actividades Favoritas</h3>
+                </div>
+                <div class="activities-grid">
+                    <!-- Activity 1 -->
+                    <div class="activity-card">
+                        <div class="activity-header">
+                            <div class="activity-icon secondary">
+                                <span class="material-symbols-outlined">picture_as_pdf</span>
+                            </div>
+                            <span class="activity-type">PDF</span>
+                        </div>
+                        <h4 class="activity-title">Actividad 3: La mejor Biomolécula</h4>
+                        <p class="activity-description">Esta actividad me gustó porque permitió investigar de forma creativa sobre las biomoléculas y presentar argumentos sobre cuál es la más importante para los seres vivos.</p>
+                        <a href="assets/teoria/actividades/favoritas/Actividad 3 La mejor Biomolecula.pdf" target="_blank" class="activity-btn">
+                            <span class="material-symbols-outlined text-sm">visibility</span>
+                            Ver archivo
+                        </a>
+                    </div>
+
+                    <!-- Activity 2 -->
+                    <div class="activity-card">
+                        <div class="activity-header">
+                            <div class="activity-icon error">
+                                <span class="material-symbols-outlined">picture_as_pdf</span>
+                            </div>
+                            <span class="activity-type">PDF</span>
+                        </div>
+                        <h4 class="activity-title">Actividad 4: Analogía de la Célula</h4>
+                        <p class="activity-description">Me pareció una forma divertida y efectiva de aprender sobre los organelos celulares al compararlos con elementos de la vida cotidiana.</p>
+                        <a href="assets/teoria/actividades/favoritas/Actividad 4 Analogia de la Celula.pdf" target="_blank" class="activity-btn">
+                            <span class="material-symbols-outlined text-sm">visibility</span>
+                            Ver archivo
+                        </a>
+                    </div>
+
+                    <!-- Activity 3 -->
+                    <div class="activity-card">
+                        <div class="activity-header">
+                            <div class="activity-icon tertiary">
+                                <span class="material-symbols-outlined">videocam</span>
+                            </div>
+                            <span class="activity-type">Video</span>
+                        </div>
+                        <h4 class="activity-title">Actividad 5: Noticieros Transporte</h4>
+                        <p class="activity-description">Grabar el noticiero fue una experiencia diferente que me ayudó a entender el transporte celular de manera práctica y memorable.</p>
+                        <a href="assets/teoria/actividades/favoritas/Actividad 5 Noticieros Transporte.mp4" target="_blank" class="activity-btn">
+                            <span class="material-symbols-outlined text-sm">play_circle</span>
+                            Ver archivo
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2.3 Actividades NO Llamativas -->
+            <section class="section section-alt">
+                <div class="section-inner">
+                    <div class="section-header">
+                        <h3 class="section-title">2.3 Actividades NO Llamativas</h3>
+                        <p class="section-subtitle">Documentación de retos y áreas de menor interés.</p>
+                    </div>
+                    <div class="activities-grid">
+                        <!-- Activity 1 -->
+                        <div class="activity-card muted">
+                            <div class="activity-header">
+                                <span class="material-symbols-outlined text-slate-400">event_busy</span>
+                                <h4 class="activity-title">Actividad 6: Mutaciones en proteínas</h4>
+                            </div>
+                            <p class="activity-description">Esta actividad no fue llamativa porque el tema de mutaciones resultó confuso y la forma de presentarlo no logró captar mi atención completamente.</p>
+                            <a href="assets/teoria/actividades/no-llamativas/Actividad 6 Mutaciones en proteinas.pdf" target="_blank" class="activity-link">
+                                <span class="material-symbols-outlined text-xs">attach_file</span>
+                                Actividad 6 Mutaciones en proteinas.pdf
+                            </a>
+                        </div>
+
+                        <!-- Activity 2 -->
+                        <div class="activity-card muted">
+                            <div class="activity-header">
+                                <span class="material-symbols-outlined text-slate-400">event_busy</span>
+                                <h4 class="activity-title">Actividad 7: Start Up basado en enzimas</h4>
+                            </div>
+                            <p class="activity-description">Aunque el tema de enzimas es interesante, la actividad requería demasiados pasos y resultó difícil de completar en el tiempo dado.</p>
+                            <a href="assets/teoria/actividades/no-llamativas/Actividad 7 Start Up basado en enzimas.pdf" target="_blank" class="activity-link">
+                                <span class="material-symbols-outlined text-xs">attach_file</span>
+                                Actividad 7 Start Up basado en enzimas.pdf
+                            </a>
+                        </div>
+
+                        <!-- Activity 3 -->
+                        <div class="activity-card muted">
+                            <div class="activity-header">
+                                <span class="material-symbols-outlined text-slate-400">event_busy</span>
+                                <h4 class="activity-title">Actividad 8: Fotosíntesis</h4>
+                            </div>
+                            <p class="activity-description">La actividad fue poco llamativa porque la información se presentó de forma muy teórica sin mucha aplicación práctica o visual.</p>
+                            <a href="assets/teoria/actividades/no-llamativas/Actividad 8 Fotosíntesis.pdf" target="_blank" class="activity-link">
+                                <span class="material-symbols-outlined text-xs">attach_file</span>
+                                Actividad 8 Fotosíntesis.pdf
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2.4 Cortos de Teoría -->
+            <section class="section">
+                <h3 class="section-title">2.4 Cortos de Teoría (Evaluaciones)</h3>
+                <div class="cortos-gallery">
+                    <div class="corto-item">
+                        <img src="assets/teoria/cortos/Corto1.png" alt="Corto 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="corto-placeholder" style="display: none;">
+                            <span class="material-symbols-outlined text-3xl">image</span>
+                        </div>
+                    </div>
+                    <div class="corto-item">
+                        <img src="assets/teoria/cortos/Corto2.png" alt="Corto 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="corto-placeholder" style="display: none;">
+                            <span class="material-symbols-outlined text-3xl">image</span>
+                        </div>
+                    </div>
+                    <div class="corto-item">
+                        <img src="assets/teoria/cortos/Corto3.png" alt="Corto 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="corto-placeholder" style="display: none;">
+                            <span class="material-symbols-outlined text-3xl">image</span>
+                        </div>
+                    </div>
+                    <div class="corto-item">
+                        <img src="assets/teoria/cortos/Corto4.png" alt="Corto 4" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="corto-placeholder" style="display: none;">
+                            <span class="material-symbols-outlined text-3xl">image</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="performance-analysis">
+                    <h4 class="analysis-title">Análisis de Desempeño</h4>
+                    <p class="analysis-text">
+                        En los cortos de teoría dediqué entre 30 y 45 minutos de repaso antes de cada evaluación. Los temas que repasé con anticipación obtuvieron mejores resultados. Mi fortaleza fue la comprensión de conceptos generales, mientras que las oportunidades de mejora están en memorizar detalles específicos como nombres de procesos y moléculas.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-copyright">
+                © 2026 Ciencias de la Vida - Portafolio Académico
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

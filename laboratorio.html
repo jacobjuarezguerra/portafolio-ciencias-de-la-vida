@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio - Ciencias de la Vida 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body class="bg-surface font-body text-on-surface">
+    <!-- SideNavBar -->
+    <aside class="sidebar" id="sidebar">
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-link">
+                <span class="nav-icon material-symbols-outlined">home</span>
+                <span class="nav-text">Inicio</span>
+            </a>
+            <a href="teoria.html" class="nav-link">
+                <span class="nav-icon material-symbols-outlined">menu_book</span>
+                <span class="nav-text">Teoría</span>
+            </a>
+            <a href="laboratorio.html" class="nav-link active" style="position:relative">
+                <span class="nav-icon material-symbols-outlined">biotech</span>
+                <span class="nav-text">Laboratorio</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Mobile Menu Button -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span class="nav-icon material-symbols-outlined">menu</span>
+    </button>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+        <!-- TopAppBar -->
+        <header class="topbar">
+            <div class="topbar-title">Ciencias de la Vida 2026</div>
+
+        </header>
+
+        <main class="main-content">
+            <!-- Hero Section -->
+            <section class="hero-lab">
+                <h1 class="hero-lab-title">Laboratorio Experimental</h1>
+                <p class="hero-lab-subtitle">
+                    Bitácora de investigación y registro de evidencias de las prácticas experimentales.
+                </p>
+            </section>
+
+            <!-- 3.1 Pasaportes Section -->
+            <section class="section" id="pasaportes">
+                <div class="section-header">
+                    <span class="section-badge">3.1 Protocolos de Entrada</span>
+                    <h2 class="section-title">Pasaportes de Laboratorio</h2>
+                </div>
+                <div class="pasaportes-grid">
+                    <!-- Useful Passport -->
+                    <div class="pasaporte-card">
+                        <div class="pasaporte-header">
+                            <span class="material-symbols-outlined text-primary">verified</span>
+                            <h3 class="pasaporte-title">Pasaporte más útil</h3>
+                        </div>
+                        <div class="pdf-preview">
+                            <canvas class="pdf-canvas" data-pdf="assets/laboratorio/pasaportes/util/Pasaporte 6.pdf"></canvas>
+                        </div>
+                        <a href="assets/laboratorio/pasaportes/util/Pasaporte 6.pdf" target="_blank" class="pasaporte-btn">
+                            <span class="material-symbols-outlined text-sm">visibility</span>
+                            Ver archivo
+                        </a>
+                        <div class="pasaporte-reflection">
+                            <p class="reflection-label">Reflexión:</p>
+                            <p class="reflection-text">
+                                Este pasaporte fue útil porque explicaba claramente los pasos a seguir en el laboratorio y me permitió llegar preparado sabiendo qué materiales necesitaba y qué procedimiento íbamos a realizar.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Less Useful Passport -->
+                    <div class="pasaporte-card">
+                        <div class="pasaporte-header">
+                            <span class="material-symbols-outlined text-outline">assignment_late</span>
+                            <h3 class="pasaporte-title">Pasaporte menos efectivo</h3>
+                        </div>
+                        <div class="pdf-preview">
+                            <canvas class="pdf-canvas" data-pdf="assets/laboratorio/pasaportes/menos-util/Pasaporte 3.pdf"></canvas>
+                        </div>
+                        <a href="assets/laboratorio/pasaportes/menos-util/Pasaporte 3.pdf" target="_blank" class="pasaporte-btn">
+                            <span class="material-symbols-outlined text-sm">visibility</span>
+                            Ver archivo
+                        </a>
+                        <div class="pasaporte-reflection">
+                            <p class="reflection-label">Reflexión:</p>
+                            <p class="reflection-text">
+                                Este pasaporte no fue tan útil porque las instrucciones no estaban lo suficientemente detalladas y tuve que preguntar durante el laboratorio para aclarar dudas que podrían haberse explicado mejor en el documento.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3.2 Cortos de laboratorio Section -->
+            <section class="section section-alt" id="cortos-lab">
+                <div class="section-inner">
+                    <div class="section-header">
+                        <span class="section-badge">3.2 Evaluaciones</span>
+                        <h2 class="section-title">Cortos de Laboratorio</h2>
+                    </div>
+                    <div class="cortos-lab-gallery">
+                        <div class="corto-lab-item">
+                            <img src="assets/laboratorio/cortos/CortoLab1.png" alt="Corto Lab 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="corto-lab-placeholder" style="display: none;">
+                                <span class="text-xs text-slate-400">[Imagen Corto 1]</span>
+                            </div>
+                        </div>
+                        <div class="corto-lab-item">
+                            <img src="assets/laboratorio/cortos/CortoLab6.png" alt="Corto Lab 6" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="corto-lab-placeholder" style="display: none;">
+                                <span class="text-xs text-slate-400">[Imagen Corto 2]</span>
+                            </div>
+                        </div>
+                        <div class="corto-lab-item">
+                            <img src="assets/laboratorio/cortos/CortoLab7.png" alt="Corto Lab 7" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="corto-lab-placeholder" style="display: none;">
+                                <span class="text-xs text-slate-400">[Imagen Corto 3]</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="performance-lab-analysis">
+                        <h4 class="analysis-title">Análisis de Desempeño</h4>
+                        <div class="analysis-grid">
+                            <div class="analysis-item">
+                                <span class="analysis-label">Interés y Motivación:</span>
+                                <p class="analysis-text">Los cortos de laboratorio fueron útiles porque me motivaron a estudiar los procedimientos antes de ir al laboratorio práctico.</p>
+                            </div>
+                            <div class="analysis-item">
+                                <span class="analysis-label">Estrategia de Estudio:</span>
+                                <p class="analysis-text">Dediqué aproximadamente 20 minutos antes de cada corto para repasar el pasaporte y los conceptos clave del laboratorio.</p>
+                            </div>
+                            <div class="analysis-item">
+                                <span class="analysis-label">Resultados Obtenidos:</span>
+                                <p class="analysis-text">Los temas que repasé con el pasaporte obtuvieron mejores resultados en los cortos, demostrando la importancia de la preparación previa.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3.3 Informes Section -->
+            <section class="section" id="informes">
+                <div class="section-header">
+                    <span class="section-badge">3.3 Ejecución Experimental</span>
+                    <h2 class="section-title">Informes de Laboratorio</h2>
+                </div>
+                <div class="informes-grid">
+                    <!-- Favorite Report -->
+                    <div class="informe-card favorite">
+                        <div class="informe-header">
+                            <h3 class="informe-title">Informe Favorito</h3>
+                            <span class="material-symbols-outlined text-primary">favorite</span>
+                        </div>
+                        <div class="pdf-preview">
+                            <canvas class="pdf-canvas" data-pdf="assets/laboratorio/informes/favorito/Informe 2.pdf"></canvas>
+                        </div>
+                        <a href="assets/laboratorio/informes/favorito/Informe 2.pdf" target="_blank" class="informe-btn">
+                            <span class="material-symbols-outlined text-sm">visibility</span>
+                            Ver informe
+                        </a>
+                        <div class="informe-reflection">
+                            <p class="reflection-text">
+                                Este informe fue mi favorito porque la práctica fue muy interesante y pude aplicar bien los conceptos aprendidos en clase. Me gustó la forma en que los resultados fueron claros y fáciles de interpretar, lo que hizo que la escritura del informe fluyera de manera natural.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Least Favorite Report -->
+                    <div class="informe-card">
+                        <div class="informe-header">
+                            <h3 class="informe-title">Práctica con mayor dificultad</h3>
+                            <span class="material-symbols-outlined text-slate-400">sentiment_dissatisfied</span>
+                        </div>
+                        <div class="pdf-preview">
+                            <canvas class="pdf-canvas" data-pdf="assets/laboratorio/informes/menos-favorito/Informe 4.pdf"></canvas>
+                        </div>
+                        <a href="assets/laboratorio/informes/menos-favorito/Informe 4.pdf" target="_blank" class="informe-btn">
+                            <span class="material-symbols-outlined text-sm">visibility</span>
+                            Ver informe
+                        </a>
+                        <div class="informe-reflection">
+                            <p class="reflection-text">
+                                Esta práctica fue la más difícil porque los procedimientos fueron más complejos y los resultados no fueron los esperados. Sin embargo, aprendí que en la ciencia no siempre los resultados son perfectos y que es importante analizar qué pudo haber salido mal para mejorar en futuras experiencias.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3.4 CSI Section -->
+            <section class="section" id="csi">
+                <div class="csi-section">
+                    <div class="csi-content">
+                        <div class="csi-header">
+                            <span class="material-symbols-outlined csi-icon">biotech</span>
+                            <div>
+                                <span class="csi-badge">3.4 Investigación Integrativa</span>
+                                <h2 class="csi-title">CSI: Reflexión de Laboratorio</h2>
+                            </div>
+                        </div>
+                        <div class="csi-grid">
+                            <div class="csi-main">
+                                <h4 class="csi-subtitle">Contenido y Hallazgos</h4>
+                                <p class="csi-text">
+                                    No tuve mayor dificultad en las actividades CSI, me acordaba de cómo se realizaban las prácticas e ignoré las distracciones como el baño maría que pusieron en la primera estación para confundirnos. Solamente tuve problema en ajustar el microscopio, pero en general me fue bien.
+                                </p>
+                            </div>
+                            <div class="csi-reflection">
+                                <h4 class="csi-subtitle">Reflexión de Habilidades</h4>
+                                <p class="csi-reflection-text">Opino que estuvo bien divertido y bien pensado el caso. La planificación de las estaciones estaba bien hecha y me permitió aplicar las destrezas aprendidas en los laboratorios de forma práctica, especialmente en el uso del microscopio y las técnicas de observación.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-copyright">
+                © 2026 Ciencias de la Vida - Portafolio Académico
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

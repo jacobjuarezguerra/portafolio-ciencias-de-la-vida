@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface": "#f8fafb",
+              "tertiary-container": "#4c7c7f",
+              "surface-container-low": "#f2f4f5",
+              "secondary-fixed": "#d3e4ff",
+              "inverse-surface": "#2e3132",
+              "surface-dim": "#d8dadb",
+              "on-primary-container": "#f7fff1",
+              "secondary": "#426086",
+              "surface-tint": "#4a6547",
+              "outline-variant": "#c3c8be",
+              "surface-container-high": "#e6e8e9",
+              "on-primary-fixed-variant": "#334d30",
+              "on-tertiary": "#ffffff",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#002021",
+              "inverse-primary": "#b0cfa9",
+              "on-secondary-container": "#3c597f",
+              "error": "#ba1a1a",
+              "tertiary": "#336366",
+              "on-secondary-fixed": "#001c38",
+              "surface-container": "#eceeef",
+              "on-primary-fixed": "#072108",
+              "surface-container-highest": "#e1e3e4",
+              "primary": "#486344",
+              "on-surface": "#191c1d",
+              "tertiary-fixed-dim": "#9ecfd1",
+              "on-surface-variant": "#434841",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "outline": "#737970",
+              "primary-fixed": "#ccebc4",
+              "primary-fixed-dim": "#b0cfa9",
+              "primary-container": "#607c5b",
+              "surface-bright": "#f8fafb",
+              "on-error": "#ffffff",
+              "on-tertiary-fixed-variant": "#1a4e50",
+              "on-secondary": "#ffffff",
+              "on-tertiary-container": "#f2ffff",
+              "surface-variant": "#e1e3e4",
+              "secondary-container": "#b3d1fd",
+              "on-error-container": "#93000a",
+              "secondary-fixed-dim": "#abc8f4",
+              "on-background": "#191c1d",
+              "tertiary-fixed": "#b9ecee",
+              "on-secondary-fixed-variant": "#2a486d",
+              "background": "#f8fafb",
+              "inverse-on-surface": "#eff1f2"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-pulse-gradient {
+            background: linear-gradient(135deg, #486344 0%, #607c5b 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 z-40 bg-white/70 backdrop-blur-xl flex flex-col p-6 shadow-[0_20px_40px_rgba(25,28,29,0.05)]">
+<div class="text-xl font-bold text-[#769371] mb-8 font-headline">Ciencias de la Vida</div>
+<nav class="flex-1 flex flex-col gap-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100/50 transition-colors duration-300 rounded-lg" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Manrope'] font-medium text-sm tracking-tight">Inicio</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100/50 transition-colors duration-300 rounded-lg" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-['Manrope'] font-medium text-sm tracking-tight">Teoría</span>
+</a>
+<a class="relative flex items-center gap-3 px-4 py-3 text-[#769371] font-bold before:content-[''] before:absolute before:left-0 before:w-1.5 before:h-1.5 before:bg-[#769371] before:rounded-full bg-slate-100/50 rounded-lg scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">biotech</span>
+<span class="font-['Manrope'] font-medium text-sm tracking-tight">Laboratorio</span>
+</a>
+</nav>
+<div class="mt-auto flex flex-col gap-1 pt-6 border-t border-outline-variant/15">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100/50 transition-colors duration-300 rounded-lg" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Manrope'] font-medium text-sm tracking-tight">Ajustes</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100/50 transition-colors duration-300 rounded-lg" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-['Manrope'] font-medium text-sm tracking-tight">Perfil</span>
+</a>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-30 flex justify-between items-center ml-64 px-8 py-4 max-w-[calc(100%-16rem)] bg-transparent">
+<div class="text-lg font-black text-slate-800 font-headline">Ciencias de la Vida 2026</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-6">
+<a class="text-slate-500 font-['Manrope'] font-semibold tracking-wide hover:text-[#769371] transition-all" href="#">Casos Integradores</a>
+<a class="text-slate-500 font-['Manrope'] font-semibold tracking-wide hover:text-[#769371] transition-all" href="#">Actividades Favoritas</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="p-2 text-slate-500 hover:text-[#769371] opacity-80 hover:opacity-100">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:text-[#769371] opacity-80 hover:opacity-100">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-primary-fixed overflow-hidden">
+<img alt="Student Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChy1VfyeXRwh-0hGZUQ9sb_rrutvyi-qnvcyyoQ0QQdWOjxem1LYJUGfUI6OvmLnuIbeKgg_QLQJRoxdzQmj3ZGKJlfDlt8MIQjihj5J7Ifec0pKgYUuq8xEM89tNj1fzQBx4PKJQH2q7acm6fg-EIERxuRk7nEwkNRynWRourl_wmY9QqbIzTIzl5AMit0VgQiuV3ZetpmWqtI9srQyVqIc_63k_ao6e_19GvWzVSVV0kGegzgXKgwIB8PjZLHaRQ9moemmxK6iM"/>
+</div>
+</div>
+</div>
+</header>
+<main class="ml-64 p-8 min-h-screen">
+<!-- Hero Section -->
+<section class="mb-16">
+<h1 class="text-4xl font-extrabold font-headline mb-4 tracking-tight">Laboratorio Experimental</h1>
+<p class="text-lg text-on-surface-variant max-w-2xl font-light">
+                Bitácora de investigación y registro de evidencias de las prácticas experimentales.
+            </p>
+</section>
+<!-- 3.1 Pasaportes Section -->
+<section class="mb-20">
+<div class="mb-8">
+<span class="text-xs font-bold uppercase tracking-[0.2em] text-[#769371] mb-2 block">3.1 Protocolos de Entrada</span>
+<h2 class="text-2xl font-bold font-headline">Pasaportes de Laboratorio</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Useful Passport -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-outline-variant/10">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">verified</span>
+<h3 class="font-bold">Pasaporte más útil</h3>
+</div>
+<div class="aspect-video bg-surface-container-low rounded-lg mb-6 flex flex-col items-center justify-center text-slate-400 border border-dashed border-outline-variant/40">
+<span class="material-symbols-outlined text-4xl mb-2">picture_as_pdf</span>
+<p class="text-xs">[Archivo PDF: Pasaporte Útil]</p>
+</div>
+<div class="space-y-2">
+<p class="text-xs font-bold text-[#769371] uppercase tracking-tighter">Reflexión:</p>
+<p class="text-sm text-on-surface-variant italic leading-relaxed">
+                            [Insertar reflexión sobre por qué este pasaporte facilitó la comprensión y ejecución de la práctica]
+                        </p>
+</div>
+</div>
+<!-- Less Useful Passport -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-outline-variant/10">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-outline">assignment_late</span>
+<h3 class="font-bold">Pasaporte menos efectivo</h3>
+</div>
+<div class="aspect-video bg-surface-container-low rounded-lg mb-6 flex flex-col items-center justify-center text-slate-400 border border-dashed border-outline-variant/40">
+<span class="material-symbols-outlined text-4xl mb-2">picture_as_pdf</span>
+<p class="text-xs">[Archivo PDF: Pasaporte Menos Útil]</p>
+</div>
+<div class="space-y-2">
+<p class="text-xs font-bold text-[#769371] uppercase tracking-tighter">Reflexión:</p>
+<p class="text-sm text-on-surface-variant italic leading-relaxed">
+                            [Insertar reflexión sobre las dificultades encontradas con este protocolo y sugerencias de mejora]
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3.2 Cortos de laboratorio Section -->
+<section class="mb-20 bg-surface-container-low -mx-8 px-8 py-16">
+<div class="max-w-7xl mx-auto">
+<div class="mb-12">
+<span class="text-xs font-bold uppercase tracking-[0.2em] text-[#769371] mb-2 block">3.2 Evaluaciones</span>
+<h2 class="text-2xl font-bold font-headline">Cortos de Laboratorio</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+<div class="aspect-video bg-surface-container-lowest rounded-xl flex items-center justify-center border border-outline-variant/20 shadow-sm">
+<span class="text-xs text-slate-400">[Imagen Corto 1]</span>
+</div>
+<div class="aspect-video bg-surface-container-lowest rounded-xl flex items-center justify-center border border-outline-variant/20 shadow-sm">
+<span class="text-xs text-slate-400">[Imagen Corto 2]</span>
+</div>
+<div class="aspect-video bg-surface-container-lowest rounded-xl flex items-center justify-center border border-outline-variant/20 shadow-sm">
+<span class="text-xs text-slate-400">[Imagen Corto 3]</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/20">
+<h4 class="font-bold mb-4 text-sm uppercase tracking-wider text-[#769371]">Análisis de Desempeño</h4>
+<div class="grid md:grid-cols-3 gap-8">
+<div>
+<span class="text-xs font-bold block mb-1">Interés y Motivación:</span>
+<p class="text-sm text-on-surface-variant leading-relaxed">[Reflexión sobre el nivel de compromiso con los temas evaluados]</p>
+</div>
+<div>
+<span class="text-xs font-bold block mb-1">Estrategia de Estudio:</span>
+<p class="text-sm text-on-surface-variant leading-relaxed">[Descripción del método y tiempo de preparación aplicado]</p>
+</div>
+<div>
+<span class="text-xs font-bold block mb-1">Resultados Obtenidos:</span>
+<p class="text-sm text-on-surface-variant leading-relaxed">[Relación entre la preparación y la calificación final]</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3.3 Laboratorios Section -->
+<section class="mb-20">
+<div class="mb-8">
+<span class="text-xs font-bold uppercase tracking-[0.2em] text-[#769371] mb-2 block">3.3 Ejecución Experimental</span>
+<h2 class="text-2xl font-bold font-headline">Prácticas de Laboratorio</h2>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<!-- Favorite Practice -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.03)] border-l-4 border-primary">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-bold text-lg">Práctica Favorita</h3>
+<span class="material-symbols-outlined text-primary">favorite</span>
+</div>
+<div class="aspect-video bg-surface-container-low rounded-lg mb-6 flex items-center justify-center text-slate-400 border border-outline-variant/30">
+<span class="text-xs">[Evidencia/Foto de la Práctica]</span>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-2 p-3 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-sm text-primary">description</span>
+<span class="text-xs font-medium">[Informe_Favorito.pdf]</span>
+</div>
+<p class="text-sm text-on-surface-variant italic leading-relaxed">
+                            "[Insertar reflexión sobre el impacto académico y personal de esta práctica específica]"
+                        </p>
+</div>
+</div>
+<!-- Least Favorite Practice -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.03)] border-l-4 border-slate-300">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-bold text-lg">Práctica con mayor dificultad</h3>
+<span class="material-symbols-outlined text-slate-400">sentiment_dissatisfied</span>
+</div>
+<div class="aspect-video bg-surface-container-low rounded-lg mb-6 flex items-center justify-center text-slate-400 border border-outline-variant/30">
+<span class="text-xs">[Evidencia/Foto de la Práctica]</span>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-2 p-3 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-sm text-slate-500">description</span>
+<span class="text-xs font-medium">[Informe_Reto.pdf]</span>
+</div>
+<p class="text-sm text-on-surface-variant italic leading-relaxed">
+                            "[Insertar reflexión sobre los retos técnicos o conceptuales y qué se aprendió de ellos]"
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3.4 CSI Section -->
+<section class="mb-20">
+<div class="bg-pulse-gradient p-12 rounded-2xl text-on-primary">
+<div class="max-w-4xl">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">biotech</span>
+<div>
+<span class="text-xs font-bold uppercase tracking-widest opacity-80 block">3.4 Investigación Integrativa</span>
+<h2 class="text-3xl font-extrabold font-headline">CSI: [Título de la Actividad]</h2>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-12">
+<div class="space-y-4">
+<h4 class="text-lg font-bold text-primary-fixed">Contenido y Hallazgos</h4>
+<p class="text-primary-fixed/90 text-sm leading-relaxed font-light">[Inserte aquí descripción del caso CSI]</p>
+<button class="mt-4 px-6 py-2 bg-primary-fixed text-on-primary-fixed rounded-lg font-bold text-xs uppercase tracking-wider hover:bg-white transition-colors">Ver Bitácora de Campo</button>
+</div>
+<div class="bg-white/10 backdrop-blur-md p-6 rounded-xl border border-white/10">
+<h4 class="text-lg font-bold text-primary-fixed mb-4">Reflexión de Habilidades</h4>
+<p class="text-primary-fixed/90 text-sm italic leading-relaxed">[Inserte aquí reflexión sobre aplicación de habilidades]</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="ml-64 p-8 flex flex-col md:flex-row justify-between items-center gap-4 bg-slate-50 border-t border-slate-200/50">
+<div class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400">© 2026 Ciencias de la Vida - Portafolio Académico</div>
+<div class="flex gap-8">
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400 hover:text-[#769371] transition-all" href="#">Contacto</a>
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400 hover:text-[#769371] transition-all" href="#">Reglamento</a>
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400 hover:text-[#769371] transition-all" href="#">Soporte</a>
+</div>
+</footer>
+</body></html>
